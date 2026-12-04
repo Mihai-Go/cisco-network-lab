@@ -1,0 +1,14 @@
+# Cisco software and VM disks are never committed
+*.iso
+*.ova
+*.ovf
+*.vmdk
+*.qcow2
+# keys and credentials
+*.pem
+*.key
+.env
+# unredacted captures and local noise
+captures-raw/
+*.log
+.DS_Store
